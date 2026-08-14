@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DOOSAN LIVE</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: #f5f5f5;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+      color: #111;
+    }
+
+    .app {
+      max-width: 500px;
+      margin: auto;
+      padding: 20px 16px 40px;
+    }
+
+    .title {
+      font-size: 28px;
+      font-weight: 800;
+      margin-bottom: 20px;
+    }
+
+    .live {
+      display: inline-block;
+      background: #e53935;
+      color: white;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 9px;
+      border-radius: 20px;
+      margin-bottom: 12px;
+    }
+
+    .score-box {
+      background: white;
+      border-radius: 20px;
+      padding: 25px 15px;
+      text-align: center;
+      box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+    }
+
+    .teams {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+    }
+
+    .team {
+      font-size: 18px;
+      font-weight: 700;
+    }
+
+    .score {
+      font-size: 42px;
+      font-weight: 900;
+      margin: 12px 0;
+    }
+
+    .inning {
+      font-size: 15px;
+      color: #777;
+    }
+
+    .card {
+      background: white;
+      border-radius: 18px;
+      padding: 18px;
+      margin-top: 14px;
+      box-shadow: 0 3px 15px rgba(0,0,0,0.06);
+    }
+
+    .card-title {
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+
+    .count {
+      font-size: 20px;
+      text-align: center;
+      margin: 10px;
+    }
+
+    .bases {
+      text-align: center;
+      font-size: 28px;
+      letter-spacing: 8px;
+      margin: 15px 0;
+    }
+
+    .play {
+      padding: 10px 0;
+      border-bottom: 1px solid #eee;
+      font-size: 14px;
+    }
+
+    .play:last-child {
+      border-bottom: none;
+    }
+
+    .update {
+      text-align: center;
+      color: #888;
+      font-size: 12px;
+      margin-top: 18px;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="app">
+
+  <div class="title">🐻 DOOSAN LIVE</div>
+
+  <div class="live">🔴 LIVE</div>
+
+  <div class="score-box">
+
+    <div class="teams">
+      <div class="team">두산</div>
+
+      <div>
+        <div class="score">
+          3 : 2
+        </div>
+        <div class="inning">
+          7회초 · 1사
+        </div>
+      </div>
+
+      <div class="team">LG</div>
+    </div>
+
+  </div>
+
+  <div class="card">
+
+    <div class="card-title">⚾ 현재 타석</div>
+
+    <div style="text-align:center; font-size:20px;">
+      김○○
+    </div>
+
+    <div class="count">
+      🟢 볼 2　🔴 스트라이크 1
+    </div>
+
+  </div>
+
+  <div class="card">
+
+    <div class="card-title">🏃 주자</div>
+
+    <div class="bases">
+      ●　○　○
+    </div>
+
+    <div style="text-align:center; color:#777;">
+      1루　2루　3루
+    </div>
+
+  </div>
+
+  <div class="card">
+
+    <div class="card-title">🔥 최근 상황</div>
+
+    <div class="play">🔥 두산 2점 홈런!</div>
+    <div class="play">김○○ 안타</div>
+    <div class="play">양○○ 삼진</div>
+    <div class="play">LG 투수 교체</div>
+
+  </div>
+
+  <div class="update">
+    마지막 업데이트: 방금 전
+  </div>
+
+</div>
+
+</body>
+</html>
